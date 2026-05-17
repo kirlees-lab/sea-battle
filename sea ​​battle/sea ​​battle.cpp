@@ -14,6 +14,9 @@ void placeShipsPlayer2() {}
 
 void movePlayer2() {}
 
+void move2Player2() {}
+
+
 int main()
 {
     std::cout << "Hello World!\n";
