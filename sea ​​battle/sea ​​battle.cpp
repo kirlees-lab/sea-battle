@@ -18,6 +18,7 @@ void move2Player2() {}
 
 void move3Player2() {}
 
+void move4Player2() {}
 
 
 int main()
