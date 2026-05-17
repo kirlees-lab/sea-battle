@@ -10,6 +10,8 @@ void move3Player1() {}
 
 void move4Player1() {}
 
+void placeShipsPlayer2() {}
+
 int main()
 {
     std::cout << "Hello World!\n";
