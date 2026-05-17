@@ -6,6 +6,8 @@ void movePlayer1(){}
 
 void move2Player1() {}
 
+void move3Player1() {}
+
 int main()
 {
     std::cout << "Hello World!\n";
